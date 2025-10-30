@@ -1,1 +1,1 @@
-# Maximum-Element-DATA-STRUCTURE-MEDIUM
+# Maximum-Element-DATA-STRUCTURE-MEDIUM.This solution efficiently tracks the maximum element in a stack by maintaining a separate max stack or storing the current maximum with each element, allowing O(1) time complexity for push, pop, and get maximum operations while processing the given queries.
